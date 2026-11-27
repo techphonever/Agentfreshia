@@ -50,6 +50,7 @@ import {AuthSheet} from '../../components/PalsHub';
 import {AccountCard} from './AccountCard';
 import {LocalApiServerCard} from './LocalApiServerCard';
 import {PurchasesCard} from './PurchasesCard';
+import {StorageAccessCard} from './StorageAccessCard';
 
 import {useTheme} from '../../hooks';
 
@@ -1684,6 +1685,8 @@ export const SettingsScreen: React.FC = observer(() => {
               </Card.Content>
             </Card>
           )}
+
+          <StorageAccessCard style={styles.card} />
 
           <PurchasesCard onSignInPress={() => setShowAuthSheet(true)} />
 
